@@ -8,7 +8,12 @@ body{
     text-decoration: underline;
     font-size: 50px;
 }
-#btns{
+#sec-title{
+    color: rgb(140, 226, 10);
+    text-decoration: underline;
+    font-size: 50px;
+}
+#btns,#btns1,#btns2,#btns3,#btns4,#back{
     width: 50%;
     height: 50px;
     border: 2px solid rgb(100, 144, 34);
@@ -30,4 +35,19 @@ body{
     position: fixed;
     right: 10%;
     top: 10%;
+}
+#dass{
+    display: none;
+}
+#dsa{
+    display: none;
+}
+#java{
+    display: none;
+}
+#ddco{
+    display: none;
+}
+#basic{
+    display: block;
 }
